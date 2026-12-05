@@ -1,0 +1,174 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background: #f3f7fa;
+    color: #142b44;
+    font-family: Arial, sans-serif;
+    line-height: 1.5;
+}
+
+.container {
+    width: 92%;
+    max-width: 960px;
+    margin: auto;
+}
+
+header, footer {
+    background: #142b44;
+    color: white;
+    padding: 18px 0;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 20px;
+    align-items: center;
+}
+
+nav a, footer a {
+    color: white;
+}
+
+nav a {
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.brand {
+    font-weight: bold;
+    margin-right: auto;
+}
+
+.hero {
+    padding: 40px 0;
+    background: linear-gradient(110deg, #d9efff, #d8f5ee);
+}
+
+h1, h2, h3, h4 {
+    margin: 0;
+}
+
+.search {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    max-width: 440px;
+}
+
+.search label {
+    width: 100%;
+    font-weight: bold;
+}
+
+.search input {
+    flex: 1;
+    min-width: 0;
+    border: 1px solid #7795a6;
+    border-radius: 6px;
+    padding: 9px;
+    font: inherit;
+}
+
+button {
+    border: 0;
+    border-radius: 6px;
+    padding: 9px 14px;
+    background: #08736e;
+    color: white;
+    font: inherit;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #065953;
+}
+
+.results {
+    padding: 28px 0;
+}
+
+.country-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+
+.innerStyle {
+    padding: 18px;
+    border: 1px solid #d8e3eb;
+    border-radius: 8px;
+    background: white;
+}
+
+.card-heading p, footer p {
+    margin: 5px 0;
+}
+
+.flag {
+    width: 90px;
+    height: 60px;
+    object-fit: contain;
+    object-position: left center;
+}
+
+.details-grid div {
+    display: flex;
+    gap: 6px;
+    margin-bottom: 3px;
+    overflow-wrap: anywhere;
+}
+
+dt {
+    font-weight: bold;
+}
+
+dt::after {
+    content: ":";
+}
+
+dd {
+    margin: 0;
+    min-width: 0;
+}
+
+.weather-guide, .weather-panel {
+    padding: 16px;
+    border-radius: 8px;
+    background: #e3f3f1;
+}
+
+.weather-guide {
+    margin-bottom: 28px;
+}
+
+.weather-panel {
+    margin-top: 12px;
+}
+
+@media (max-width: 620px) {
+    .country-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .brand {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}

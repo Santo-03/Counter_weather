@@ -1,0 +1,62 @@
+<!-- Shahrin Razzak Santo | Student ID: 2210103 | MIS455 -->
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Search for countries and check current weather in their capital cities.">
+    <title>World Explorer – Country &amp; Weather Finder</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header id="home">
+        <nav class="container nav-links" aria-label="Main navigation">
+            <a class="brand" href="#home">World Explorer</a>
+            <a href="#home">Home</a>
+            <a href="#explore">Explore Countries</a>
+            <a href="#weather">Weather</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="explore">
+            <div class="container">
+                <h1>Explore the World</h1>
+                <p>Discover Countries and Real-Time Weather</p>
+                <form class="search" onsubmit="connect(); return false;">
+                    <label for="searchBox">Country name</label>
+                    <input id="searchBox" type="search" placeholder="e.g. Bangladesh" maxlength="100">
+                    <button type="submit">Search</button>
+                </form>
+            </div>
+        </section>
+
+        <section class="container results">
+            <h2>Search results</h2>
+            <p id="searchStatus" role="status">Enter a country name to begin.</p>
+            <div id="displayArea" class="country-grid"></div>
+        </section>
+
+        <section class="container weather-guide" id="weather">
+            <h2>Capital city weather</h2>
+            <p>Click <strong>More Details</strong> on a country card to see its capital city's weather.</p>
+        </section>
+    </main>
+
+    <footer id="about">
+        <div class="container">
+            <strong>World Explorer</strong>
+            <p>Developed by: Shahrin Razzak Santo · Student ID: 2210103</p>
+            <p>Course: MIS455 · Web Applications and Internet</p>
+            <p>
+                <a href="https://restcountries.conventus.de/">Country data from REST Countries (community host)</a>
+                · <a href="https://open-meteo.com/">Weather data by Open-Meteo</a>
+            </p>
+            <p>© 2026 Shahrin Razzak Santo</p>
+        </div>
+    </footer>
+</body>
+</html>
